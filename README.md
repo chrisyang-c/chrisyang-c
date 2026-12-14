@@ -17,4 +17,4 @@
 | 3 | ANN 類神經網路 | 糖尿病病程預測：線性迴歸 vs ANN（nnet），含 30 次隨機切分穩健性檢查（R） | [ANN-Diabetes-Progression](https://github.com/chrisyang-c/ANN-Diabetes-Progression) |
 | 4 | CNN 卷積神經網路 | MobileNetV2 日常物品辨識、自己設計濾鏡、Fashion-MNIST 迷你訓練與實驗（Colab） | [CNN-Image-Recognition](https://github.com/chrisyang-c/CNN-Image-Recognition) |
 
-> 每份作業的截圖與步驟說明放在各 repo 的 `作業截圖/` 資料夾。
+> 每份作業的程式、結果與說明都放在各自的 repo，詳見各 repo 的 README。
