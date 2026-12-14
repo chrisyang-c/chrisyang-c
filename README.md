@@ -13,5 +13,6 @@
 | # | 作業 | 內容 | 連結 |
 |---|------|------|------|
 | 1 | Git 與 GitHub 版本控制工具入門 | 建立本地儲存庫、stage／commit、reset、push、clone、pull | [git-tutorial](https://github.com/chrisyang-c/git-tutorial) |
+| 2 | CNN 卷積神經網路 | MobileNetV2 日常物品辨識、自己設計濾鏡、Fashion-MNIST 迷你訓練與實驗（Colab） | [CNN-Image-Recognition](https://github.com/chrisyang-c/CNN-Image-Recognition) |
 
 > 每份作業的截圖與步驟說明放在各 repo 的 `作業截圖/` 資料夾。
